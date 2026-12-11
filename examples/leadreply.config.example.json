@@ -1,0 +1,14 @@
+{
+  "business_name": "Lumen Realty",
+  "agent_name": "Maya",
+  "tone": "warm, helpful, and professional",
+  "signature": "lumenrealty.example · (415) 555-0100",
+  "reply_phone": "(415) 555-0100",
+  "booking_link": "https://cal.example.com/lumen-realty",
+  "channels": ["email", "sms"],
+  "service_areas": [
+    "Mission District", "Noe Valley", "Sunset", "Richmond District",
+    "Bernal Heights", "Pacific Heights", "SoMa", "Marina", "Oakland",
+    "Berkeley"
+  ]
+}
