@@ -1,0 +1,33 @@
+{
+  "id": "reply_20261211-171000-884",
+  "captured_at": "2026-12-11T17:10:00",
+  "source": "Zillow",
+  "inbound_message": "Hi, I saw your listing for 142 Maple Street on Zillow and I'm really interested. Is it still available? We're hoping to buy in the next couple of weeks and our budget is around $625k. Could someone give me a call? Thanks - Jordan Blake, jordan.blake@email.com, (415) 555-0132",
+  "insight": {
+    "intent": "buyer",
+    "contact_name": "Jordan Blake",
+    "email": "jordan.blake@email.com",
+    "phone": "(415) 555-0132",
+    "budget": 625000,
+    "budget_display": "$625k",
+    "property_interest": "142 Maple Street",
+    "beds": null,
+    "location": null,
+    "timeline": "in the next couple of weeks",
+    "urgency": "high",
+    "questions": [
+      "Is it still available?",
+      "Could someone give me a call?"
+    ],
+    "source": "Zillow",
+    "score": 100,
+    "temperature": "hot",
+    "recommended_priority": "now",
+    "recommended_action": "Send the reply, then call Jordan today \u2014 hot lead: clear intent, wants to move in the next couple of weeks, and left a direct contact."
+  },
+  "draft": {
+    "email_subject": "Re: your enquiry about 142 Maple Street",
+    "email_body": "Hi Jordan,\n\nThanks for reaching out about 142 Maple Street \u2014 great to hear from you.\n\nGood news \u2014 142 Maple Street is still on the market, and I'd be glad to help you take the next step.\n\nWould mornings or afternoons suit you better for a quick call?\n\nAre you free for a quick 10-minute call later today? You can reply here or call/text me directly at (415) 555-0100. Prefer to pick a slot yourself? Grab a time here: https://cal.example.com/lumen-realty\n\nWarm regards,\nMaya\nLumen Realty\nlumenrealty.example \u00b7 (415) 555-0100",
+    "sms_body": "Hi Jordan, it's Maya from Lumen Realty. Thanks for your message about 142 Maple Street \u2014 yes, it's still available! When's a good time for a quick call? You can reply right here. - Maya"
+  }
+}

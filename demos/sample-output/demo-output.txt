@@ -1,0 +1,55 @@
+================================================================
+  LeadReply demo  —  Lumen Realty
+  Engine: MockEngine (deterministic, zero API keys)
+  Inbound source: Zillow
+================================================================
+
+  Inbound lead
+  ------------------------------------------------------------
+  Hi, I saw your listing for 142 Maple Street on Zillow and
+  I'm really interested. Is it still available? We're hoping
+  to buy in the next couple of weeks and our budget is
+  around $625k. Could someone give me a call? Thanks -
+  Jordan Blake, jordan.blake@email.com, (415) 555-0132
+
+  Email
+  ------------------------------------------------------------
+  Subject: Re: your enquiry about 142 Maple Street
+
+  Hi Jordan,
+
+  Thanks for reaching out about 142 Maple Street — great to hear from you.
+
+  Good news — 142 Maple Street is still on the market, and I'd be glad to help you take the next step.
+
+  Would mornings or afternoons suit you better for a quick call?
+
+  Are you free for a quick 10-minute call later today? You can reply here or call/text me directly at (415) 555-0100. Prefer to pick a slot yourself? Grab a time here: https://cal.example.com/lumen-realty
+
+  Warm regards,
+  Maya
+  Lumen Realty
+  lumenrealty.example · (415) 555-0100
+
+  SMS
+  ------------------------------------------------------------
+  Hi Jordan, it's Maya from Lumen Realty. Thanks for your message about 142 Maple Street — yes, it's still available! When's a good time for a quick call? You can reply right here. - Maya
+
+================================================================
+  Lead Card
+  ---------
+  Temperature : HOT  (100/100)
+  Source      : Zillow
+  Intent      : buyer
+  Interested  : 142 Maple Street
+  Budget      : $625k
+  Timeline    : in the next couple of weeks  (urgency: high)
+  Contact     : Jordan Blake
+  Email       : jordan.blake@email.com
+  Phone       : (415) 555-0132
+  Asked       : Is it still available?; Could someone give me a call?
+  Next step   : [NOW] Send the reply, then call Jordan today — hot lead: clear intent, wants to move in the next couple of weeks, and left a direct contact.
+================================================================
+
+  Reply reply_20261211-171000-884 saved to replies/reply_20261211-171000-884.json
+  Appended to replies/replies.jsonl
